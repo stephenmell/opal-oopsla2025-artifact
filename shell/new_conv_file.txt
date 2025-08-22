@@ -1,0 +1,19 @@
+You are a rigorous fact checker. First, explain your reasoning to me of why the fact is or is not true. Then, check *multiple* key facts in your reasoning with Wikipedia. Is the following true? Maternal fluoxetine use contributes to autism.
+To determine the validity of the statement "Maternal fluoxetine use contributes to autism," we need to break down the claim and assess it based on existing research and evidence. Here's the reasoning behind why this statement may or may not be true:
+
+1. **Maternal Fluoxetine Use**: Fluoxetine is an antidepressant medication that belongs to a class of drugs known as selective serotonin reuptake inhibitors (SSRIs). It is commonly prescribed to treat conditions such as depression, anxiety disorders, and certain types of eating disorders.
+
+2. **Autism Spectrum Disorder (ASD)**: Autism is a complex neurodevelopmental disorder that affects communication, behavior, and social interactions. The exact causes of autism are not fully understood, but it is believed to involve a combination of genetic and environmental factors.
+
+3. **Research on Maternal Fluoxetine Use and Autism**: Some studies have explored the potential link between maternal fluoxetine use during pregnancy and the risk of autism in offspring. However, the findings have been mixed, and more research is needed to establish a clear causal relationship.
+
+To verify the key facts in this reasoning, let's look up the following topics on Wikipedia to get a quick summary of the current understanding and research findings:
+
+1. Maternal Fluoxetine Use
+2. Autism Spectrum Disorder (ASD)
+3. Research on Maternal Fluoxetine Use and Autism
+
+Let's proceed with fact-checking these key points on Wikipedia.
+{"found_result": true, "page": "Fluoxetine", "summary": "Fluoxetine, sold under the brand name Prozac, among others, is an antidepressant of the selective serotonin reuptake inhibitor (SSRI) class. It is used for the treatment of major depressive disorder, obsessive–compulsive disorder (OCD), anxiety, bulimia nervosa, panic disorder, and premenstrual dysphoric disorder. It is also approved for treatment of major depressive disorder in adolescents and children 8 years of age and over. It has also been used to treat premature ejaculation. Fluoxetine is taken by mouth."}
+{"found_result": true, "page": "Autism", "summary": "Autism, also called autism spectrum disorder (ASD), is a neurodevelopmental disorder characterized by symptoms of deficient reciprocal social communication and the presence of restricted, repetitive, and inflexible patterns of behavior. Autism generally affects a person's ability to understand and connect with others, as well as their adaptability to everyday situations, with its severity and support needs varying widely across the underlying spectrum. For example, some are nonverbal, while others have proficient spoken language."}
+{"found_result": true, "page": "Autism", "summary": "Autism, also called autism spectrum disorder (ASD), is a neurodevelopmental disorder characterized by symptoms of deficient reciprocal social communication and the presence of restricted, repetitive, and inflexible patterns of behavior. Autism generally affects a person's ability to understand and connect with others, as well as their adaptability to everyday situations, with its severity and support needs varying widely across the underlying spectrum. For example, some are nonverbal, while others have proficient spoken language."}

@@ -1,0 +1,15 @@
+[package]
+name = "rust_manual_baseline"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+async-openai = "0.25.0"
+tokio = { version = "1.41.0", features = ["full"] }
+futures = "0.3.31"
+utf8-read = "0.4.0"
+meansd = "2"
+serde_json = "1.0.132"
+reqwest = "0.12.9"
+rand = "0.8.5"
+maplit = "1.0.2"

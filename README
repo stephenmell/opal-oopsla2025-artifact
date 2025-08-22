@@ -1,0 +1,28 @@
+# Introduction
+This artifact serves two purposes:
+- It generates the timing results, found Section 6 of the paper "Opportunistically Parallel Lambda Calculus"
+- It allows the writing and execution of new Opal programs
+
+# Hardware Dependencies
+There are no significant hardware dependencies. One example, JSONDec, uses a local LLM (GPT-Neo-125M), which will evaluate faster on more powerful CPU or a GPU, but will run on a standard CPU. Making requests to OpenAI requires an OpenAI API key (included), but we also provide replayable recordings of the network interactions used in our original experiments.
+
+# Getting Started
+Opal can be set up using Docker or Pip. For replicating results, we suggest using Docker, as baselines require the installation of PaSh and Rust. Pip may be preferred for writing actual programs.
+
+## Via Docker
+First, build the Docker image with `docker build --platform linux/amd64 -t opal_artifact .`. This should take around 5 minutes.
+
+If you are on a non amd64 machine (e.g. an M1 Mac), the `--platform linux/amd64` should ensure that the code runs. However, it may be significantly slower than running natively, which may affect timing results.
+
+Run `docker run -v "$(realpath .)":/root/opal -w /root/opal --rm -ti opal_artifact bash` to drop into a shell in the Docker environment, where subsequent commands can be run.
+
+## Via Pip
+We suggest using a fresh virtual environment with Python 3.10.18. Unless you need GPU support in PyTorch, run `pip3 install torch==2.7.1+cpu --index-url https://download.pytorch.org/whl/cpu` to install the CPU-only version, which is a smaller download. Finally, install the local monoprune package with `pip3 install ./opal_artifact/`.
+
+# Replicating Results
+To run re-all experiments from provided recordings, run `python opal_artifact/pipeline_all.py --overwrite`. This will take about 90 minutes. To run individual experiments, use `python opal_artifact/pipeline_run.py --benchmark BENCHMARK --approach APPROACH --trial N --overwrite`, or modify `BENCHMARKS`, `APPROACHES`, or `TRIALS` in `opal_artifact/pipeline_common.py` and re-run `pipeline_all.py`---e.g. running just "opal", "python", and "manual" approaches. For benchmark-approach pairs that are not in Figure 16, an error will be thrown, but this is expected.
+
+To generate Figure 16, run `python opal_artifact/pipeline_figure.py`, which will output LaTeX code. All results except for the "jsondec" bechmark should match the paper results closely. "jsondec" uses a local model, and so the running times, and the improvement due to parallelization, will depend on your local hardware. For PaSh, many results exhibit *worse* performance than reported in the paper, for unknown reasons---we are working with the PaSh authors to understand this. We omit Apache Flink, as it only supports a single benchmark program (and even that with qualifications) and would add significant complexity and dependencies to the artifact.
+
+# Programming in Opal
+Refer to `opal_artifact/opal_demo.py` for an annotated demonstration of how to write and execute Opal programs. It is also, of course, executable.

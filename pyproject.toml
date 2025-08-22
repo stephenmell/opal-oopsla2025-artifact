@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "opal_artifact"
+version = "0.0.1"
+requires-python = ">=3.10"
+classifiers = []
+dependencies = [
+    "async_lru == 2.0.5",
+    "openai == 1.92.2",
+    "aiohttp == 3.12.13",
+    "torch == 2.7.1",
+    "transformers == 4.53.0",
+    "json_stream == 2.3.3",
+    "termcolor == 2.4.0",
+    "flask == 3.1.1",
+    "jsonstream == 0.0.1",
+    "sglang == 0.4.6.post5",
+]
+
+[tool.pyright]
+reportUnnecessaryComparison = false
+
+[tool.autopep8]
+aggressive = 3
